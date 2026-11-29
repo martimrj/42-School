@@ -437,12 +437,4 @@ The first line has 29 characters.
 
 ### AI Usage
 
-I used Claude as a tutor, in a guided mode. It explained concepts, pointed out the kind of error in my code, gave hints and suggested how to test each part. It did not give me the code of the functions: I wrote it myself, and I can explain it.
-
-**Topics covered:**
-
-- **Defined, implementation-defined and undefined behavior** — applied to a lone `%` in the format string and to `NULL` passed to `%s` and `%p`.
-- **Output buffering** — the difference between the buffered output of `printf()` and direct calls to `write()`.
-- **Variadic functions** — how `va_start()`, `va_arg()` and `va_end()` work, with `va_list` acting as a cursor over the arguments.
-- **Lookup tables** — what they are and how they work.
-- **Recursion** — how the digits are printed in the correct order, traced step by step with a small number.
+I used Claude as a tutor.
