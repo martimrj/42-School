@@ -11,8 +11,7 @@ SRCS 		= ft_printf.c \
        		  src/ft_printf_str.c \
        		  src/ft_printf_base.c \
        		  src/ft_printf_nbr.c \
-       		  src/ft_printf_ptr.c \
-       		  src/ft_printf_unsigned.c
+        	  src/ft_printf_ptr.c
 
 OBJS 		= $(SRCS:.c=.o)
 

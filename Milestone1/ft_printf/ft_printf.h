@@ -24,6 +24,5 @@ int	ft_printf_str(char *str);
 int	ft_printf_base(unsigned long nb, const char *digits);
 int	ft_printf_ptr(void *ptr);
 int	ft_printf_nbr(int nbr);
-int	ft_printf_unsigned(unsigned int nbr);
 
 #endif
