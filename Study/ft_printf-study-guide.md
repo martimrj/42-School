@@ -15,7 +15,7 @@ The current dispatcher in `ft_printf.c` recognizes:
 | `%p` | `void *` | pointer in lowercase hexadecimal with `0x` prefix |
 | `%d` | `int` | signed decimal |
 | `%i` | `int` | signed decimal, same implementation as `%d` |
-| `%u` | `unsigned int` | unsigned decimal |
+| `%u` | `unsigned int` | unsigned decimal |git push --force-with-lease
 | `%x` | `unsigned int` | lowercase hexadecimal |
 | `%X` | `unsigned int` | uppercase hexadecimal |
 | `%%` | none | one literal percent sign |
@@ -26,7 +26,7 @@ This is the basic 42 subject subset. Widths, precision, flags, length modifiers,
 
 - `ft_printf.c`: public entry point, variadic argument setup, format scanning, and conversion dispatch.
 - `ft_printf.h`: declarations shared between the implementation files and included system/library headers.
-- `ft_printf_char.c`: writes one character.
+- `ft_printf_char.c`: writes one charagit push --force-with-leasecter.
 - `ft_printf_str.c`: writes a string and handles a null string pointer.
 - `ft_printf_base.c`: recursively prints a non-negative integer using a digit alphabet.
 - `ft_printf_nbr.c`: prints a signed `int` by handling the sign and delegating its magnitude to the base printer.
