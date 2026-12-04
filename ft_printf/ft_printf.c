@@ -6,7 +6,7 @@
 /*   By: majesus <majesus@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 17:56:36 by majesus           #+#    #+#             */
-/*   Updated: 2026/11/29 20:47:37 by majesus          ###   ########.fr       */
+/*   Updated: 2026/12/02 21:38:36 by majesus          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,9 @@ static int	writer(const char *format, size_t *i, va_list *va)
 	{
 		written = check(format[*i + 1], va);
 		if (written < 0)
+		{
 			return (-1);
+		}
 		(*i)++;
 	}
 	(*i)++;
@@ -63,14 +65,18 @@ int	ft_printf(const char *format, ...)
 
 	i = 0;
 	total = 0;
+	if (!format)
+		return (-1);
 	va_start(var, format);
 	while (format[i])
 	{
 		written = writer(format, &i, &var);
 		if (written < 0)
+		{
+			va_end(var);
 			return (-1);
+		}
 		total += written;
 	}
-	va_end(var);
 	return (total);
 }
