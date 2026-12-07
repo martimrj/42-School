@@ -30,8 +30,6 @@ static int	check(char c, va_list *ap)
 		return (ft_printf_base(va_arg(*ap, unsigned int), "0123456789ABCDEF"));
 	if (c == '%')
 		return (ft_printf_char('%'));
-	if (c == 'b')
-		return (ft_printf_base(va_arg(*ap, unsigned int), "01"));
 	return (-1);
 }
 

@@ -393,7 +393,7 @@ int	main(void)
 Assuming `main.c` is located in the root directory of the repository, compile and link it with the library:
 
 ```sh
-cc -Wall -Wextra -Werror -I./includes/ main.c libftprintf.a -o example
+cc -Wall -Wextra -Werror -I. main.c libftprintf.a -o example
 ```
 
 Run the resulting executable:
