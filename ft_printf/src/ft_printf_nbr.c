@@ -6,7 +6,7 @@
 /*   By: majesus <majesus@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 20:39:24 by majesus           #+#    #+#             */
-/*   Updated: 2026/11/29 20:32:02 by majesus          ###   ########.fr       */
+/*   Updated: 2026/12/06 12:33:56 by majesus          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,4 +32,4 @@ int	ft_printf_nbr(int nbr)
 		return (-1);
 	count += written;
 	return (count);
-} 
+}

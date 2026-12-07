@@ -6,21 +6,11 @@
 /*   By: majesus <majesus@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 20:39:20 by majesus           #+#    #+#             */
-/*   Updated: 2026/11/27 20:39:21 by majesus          ###   ########.fr       */
+/*   Updated: 2026/12/06 12:54:05 by majesus          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-
-static size_t	string_length(const char *str)
-{
-	size_t	len;
-
-	len = 0;
-	while (str[len])
-		len++;
-	return (len);
-}
 
 int	ft_printf_base(unsigned long nb, const char *digits)
 {
@@ -28,9 +18,7 @@ int	ft_printf_base(unsigned long nb, const char *digits)
 	int		count;
 	int		written;
 
-	base = string_length(digits);
-	if (base < 2)
-		return (-1);
+	base = ft_strlen(digits);
 	count = 0;
 	if (nb >= base)
 	{

@@ -6,7 +6,7 @@
 /*   By: majesus <majesus@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 17:56:36 by majesus           #+#    #+#             */
-/*   Updated: 2026/11/29 20:47:37 by majesus          ###   ########.fr       */
+/*   Updated: 2026/12/06 12:40:00 by majesus          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ static int	check(char c, va_list *ap)
 		return (ft_printf_base(va_arg(*ap, unsigned int), "0123456789abcdef"));
 	if (c == 'X')
 		return (ft_printf_base(va_arg(*ap, unsigned int), "0123456789ABCDEF"));
-	else if (c == '%')
+	if (c == '%')
 		return (ft_printf_char('%'));
 	return (-1);
 }
@@ -68,7 +68,10 @@ int	ft_printf(const char *format, ...)
 	{
 		written = writer(format, &i, &var);
 		if (written < 0)
+		{
+			va_end(var);
 			return (-1);
+		}
 		total += written;
 	}
 	va_end(var);
