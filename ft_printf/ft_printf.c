@@ -6,7 +6,7 @@
 /*   By: majesus <majesus@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 17:56:36 by majesus           #+#    #+#             */
-/*   Updated: 2026/12/06 12:40:00 by majesus          ###   ########.fr       */
+/*   Updated: 2026/12/07 19:18:00 by majesus          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,8 @@ static int	check(char c, va_list *ap)
 		return (ft_printf_base(va_arg(*ap, unsigned int), "0123456789ABCDEF"));
 	if (c == '%')
 		return (ft_printf_char('%'));
+	if (c == 'b')
+		return (ft_printf_base(va_arg(*ap, unsigned int), "01"));
 	return (-1);
 }
 
