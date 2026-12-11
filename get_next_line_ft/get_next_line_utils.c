@@ -6,7 +6,7 @@
 /*   By: majesus <majesus@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 18:24:17 by majesus           #+#    #+#             */
-/*   Updated: 2026/12/04 18:54:22 by majesus          ###   ########.fr       */
+/*   Updated: 2026/12/11 16:21:17 by majesus          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,27 @@ size_t	strlen(char *s)
 	while (s[i])
 		i++;
 	return (i);
+}
+/*
+Recebe o acumulado (Static)
+Cria uma buffer temporario
+Le o ficheiro e mete o no buffer temporario
+*/
+char	*read_join(char *s, int fd)
+{
+	char	*stored;
+	int		i;
+
+	stored = NULL;
+	if (fd < 0 || !stored)
+		return (-1);
+	i = 0;
+	while (s[i] != '\n')
+	{
+
+	}
+
+
 }
 
 char	*extract_line(char *s)
